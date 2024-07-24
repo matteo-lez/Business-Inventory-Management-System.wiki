@@ -13,6 +13,19 @@ Available: https://jelvix.com/blog/software-requirements-specification
 ## 2. Overall description
 ### 2.1. Product perspective
 ### 2.2. Product features
+
+1. Product management
+* Add, edit, and delete products.
+* Track product details such as name, category, quantity, and price.
+2. Supplier management
+* Add, edit, and delete suppliers.
+* Track supplier details such as name, contact information, payments, and products supplied.
+3. Inventory tracking
+* View current inventory levels.
+* Update inventory quantities based on purchases and sales.
+* View individual product information such as
+4. Reporting
+
 ### 2.3. User classes and characteristics
 ## 3. User interfaces
 ### 3.1. Image-1
