@@ -3,9 +3,15 @@
 **Date:** Q3 2024
 ## 1. Introduction
 ### 1.1. Purpose
-### 1.2. Scope
-### 1.3. Definitions, acronyms, and abbreviations
-### 1.4. References
+This document serves as the software requirements specification for a new information system aimed at enhancing the inventory management process for businesses. The purpose of this system is to assist with the tracking and management of products, monitor inventory levels, manage supplier information, and generate reports. By doing so, it aims to improve efficiency, reduce errors, and provide better oversight of inventory activities.
+### 1.2. Definitions, acronyms, and abbreviations
+BIMS - Bussiness Inventory Management System
+### 1.3. Intended audience
+The target audience for this specification includes project managers, designers, developers, and testers.
+### 1.4. Scope
+### 1.5. References
+Jelvix' Software Requirements Specification Example and Guide, Kyrylo Iusov, 2024, [Online].\
+Available: https://jelvix.com/blog/software-requirements-specification
 ## 2. Overall description
 ### 2.1. Product perspective
 ### 2.2. Product features
