@@ -23,30 +23,59 @@ The application is intended to run on individual workstations, while the central
 
 By centralizing data and providing a user-friendly interface, BIMS aims to reduce the complexity and manual effort involved in inventory management, thereby allowing businesses to focus more on their core operations and strategic goals.
 ### 2.2. Product features
-1. Product management
+**1. Product management**
 * Add, edit, and delete products.
 * Attach product details and descriptions to enhance product information.
 * Assign products to specific categories for better organization.
 * Track product information such as name, category, quantity, price, and supplier.
-2. Supplier management
+
+**2. Supplier management**
 * Add, edit, and delete suppliers.
 * Track supplier details such as name, contact information, payment terms, and products supplied.
 * Monitor supplier performance through ratings.
 * Manage purchase orders and track order history with each supplier.
 * Set preferred suppliers for specific products to streamline reordering processes.
-3. Inventory tracking
+
+**3. Inventory tracking**
 * View current inventory levels in real time.
 * Update inventory quantities based on purchases and sales.
 * View individual product information such as stock location, reorder status, and expiration dates.
-4. Notifications and alerts
+
+**4. Notifications and alerts**
 * Generate alerts for low stock levels, overstock situations, and upcoming expiration dates.
 * Configure alerts for critical events such as inventory discrepancies or supplier delays.
 * Receive notifications via email or in-app messages.
-5. User management
+
+**5. User management**
 * Add, edit, and delete user accounts with different roles and permissions.
 * Assign specific access rights to users based on their roles (e.g. manager, employee).
 * Implement secure authentication mechanisms to protect sensitive data.
 ### 2.3. User classes and characteristics
+**1. Employee**
+* Description:
+  * Employees are the primary users responsible for day-to-day operations involving inventory management. They handle tasks such as updating inventory levels, processing orders, and managing product details.
+* Responsibilities:
+  * Add, edit, and delete products.
+  * Update inventory quantities based on purchases and sales.
+  * Perform routine inventory audits.
+* Permissions:
+  * Access to product management features.
+  * Ability to update and view inventory levels.
+  * Cannot access administrative settings, user management, or supplier management features.
+
+**2. Manager**
+* Description:
+  * Managers oversee the overall inventory management process, making strategic decisions based on data provided by the system. They are responsible for high-level supervision, reporting, and system administration.
+* Responsibilities:
+  * Oversee and verify the accuracy of inventory updates performed by employees.
+  * Monitor supplier performance and manage supplier relationships.
+  * Manage supplier details and process incoming deliveries.
+  * Ensure compliance with company policies and procedures.
+  * Manage user accounts and set permissions for employees.
+* Permissions:
+  * Manage supplier information and track performance metrics.
+  * Access to administrative settings, including user management.
+  * Authority to configure notifications and alerts.
 ## 3. User interfaces
 ### 3.1. Image-1
 ### 3.2. Image-2
