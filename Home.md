@@ -17,22 +17,39 @@ Jelvix' Software Requirements Specification Example and Guide, Kyrylo Iusov, 202
 Available: https://jelvix.com/blog/software-requirements-specification
 ## 2. Overall description
 ### 2.1. Product perspective
-### 2.2. Product features
+The Business Inventory Management System (BIMS) is a software solution designed to enhance the efficiency and accuracy of inventory management for small and medium-sized businesses. This system includes features for managing product information, tracking inventory levels, handling supplier details, and generating detailed reports. BIMS operates as a desktop application on the user's computer, with a centralized database to ensure data consistency and reliability.
 
+The application is intended to run on individual workstations, while the centralized database will store all relevant data. Direct interaction with other systems is not anticipated; however, indirect dependencies may exist based on integration needs with external systems for data import/export or reporting purposes.
+
+By centralizing data and providing a user-friendly interface, BIMS aims to reduce the complexity and manual effort involved in inventory management, thereby allowing businesses to focus more on their core operations and strategic goals.
+### 2.2. Product features
 1. Product management
 * Add, edit, and delete products.
-* Track product details such as name, category, quantity, and price.
+* Attach product details and descriptions to enhance product information.
+* Assign products to specific categories for better organization.
+* Track product information such as name, category, quantity, price, and supplier.
 2. Supplier management
 * Add, edit, and delete suppliers.
-* Track supplier details such as name, contact information, payments, and products supplied.
+* Track supplier details such as name, contact information, payment terms, and products supplied.
+* Monitor supplier performance through ratings.
+* Manage purchase orders and track order history with each supplier.
+* Set preferred suppliers for specific products to streamline reordering processes.
 3. Inventory tracking
-* View current inventory levels.
+* View current inventory levels in real time.
 * Update inventory quantities based on purchases and sales.
-* View individual product information such as
-4. Reporting
-
+* View individual product information such as stock location, reorder status, and expiration dates.
+4. Notifications and alerts
+* Generate alerts for low stock levels, overstock situations, and upcoming expiration dates.
+* Configure alerts for critical events such as inventory discrepancies or supplier delays.
+* Receive notifications via email or in-app messages.
+5. User management
+* Add, edit, and delete user accounts with different roles and permissions.
+* Assign specific access rights to users based on their roles (e.g. manager, employee).
+* Implement secure authentication mechanisms to protect sensitive data.
 ### 2.3. User classes and characteristics
 ## 3. User interfaces
 ### 3.1. Image-1
 ### 3.2. Image-2
 ### 3.3. Image-3
+## 4. Other information
+The software solution accessible on this webpage is a presentation of an implementation of BIMS for a fictional company named _YourCompany_. All of the products, suppliers, users, and the inventory itself are fictional and are made for presentation purposes.
